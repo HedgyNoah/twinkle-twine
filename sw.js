@@ -1,6 +1,6 @@
 /* Twinkle Twine: keeps the game on the phone, so it also plays without internet.
    FILES and VERSION are written by tools/offline-files.js. Run it after changing any file. */
-const VERSION = 'twinkle-twine-v2';
+const VERSION = 'twinkle-twine-v3';
 const FILES = [
   './', 'index.html', 'manifest.webmanifest', 'css/style.css', 'js/art.js', 'js/game.js',
   'js/gift.js', 'js/levels.js', 'js/rules.js', 'js/sound.js', 'icons/icon-180.png', 'icons/icon-192.png',

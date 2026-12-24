@@ -8,7 +8,7 @@
   const $ = (id) => document.getElementById(id);
   const TEST = /[#&]test\b/.test(location.hash);
   const calmQuery = window.matchMedia('(prefers-reduced-motion: reduce)'), calm = () => calmQuery.matches;
-  const GIFT = Object.assign({ herName: '', from: '', letter: ['Merry Christmas.'] }, window.GIFT);
+  const GIFT = Object.assign({ herName: '', greeting: '', from: '', letter: ['Merry Christmas.'] }, window.GIFT);
   const LAST = LEVELS.length - 1;
   /* The usual rounded face lacks letters like ư or ỳ on some computers, and a mixed name looks broken. */
   const personal = (el) => el.classList.toggle('accents', /[^\u0000-\u00ff\u2010-\u2026]/.test(el.textContent));
@@ -387,9 +387,9 @@
   function onPlay() { Sound.button(); const next = nextWindow(); if (next < 0) go('letter'); else go('intro', next); }
 
   function writeLetter() {
-    const el = $('letterText'), her = String(GIFT.herName || '').trim(), from = String(GIFT.from || '').trim(), lines = [].concat(GIFT.letter || []).map(String).filter(Boolean); el.textContent = '';
+    const el = $('letterText'), her = String(GIFT.herName || '').trim(), hello = String(GIFT.greeting || '').trim() || (her && 'Dear ' + her + ','), from = String(GIFT.from || '').trim(), lines = [].concat(GIFT.letter || []).map(String).filter(Boolean); el.textContent = '';
     const add = (words, kind) => { const p = document.createElement('p'); p.textContent = words; if (kind) p.className = kind; p.style.animationDelay = 0.5 + el.children.length * 0.55 + 's'; el.append(p); };
-    if (her) add('Dear ' + her + ',', 'dear'); lines.forEach((l) => add(l)); if (from) add(from, 'from'); personal(el);
+    if (hello) add(hello, 'dear'); lines.forEach((l) => add(l)); if (from) add(from, 'from'); personal(el);
     $('letter').querySelector('.paper').scrollTop = 0;
   }
 

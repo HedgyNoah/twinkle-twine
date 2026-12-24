@@ -1,9 +1,10 @@
 /* =====================================================================================
    EDIT ME!  This is the personal part of the gift.
 
-   herName: her name, for the title screen and the start of the letter.
-   from:    your name, to sign the letter.
-   letter:  what she reads after the last window. One 'quoted' line per paragraph, each
+   herName:  her name, shown as 'for ...' on the title screen.
+   greeting: how the letter starts. Leave it empty for 'Dear' and her name.
+   from:     your name, to sign the letter.
+   letter:   what she reads after the last window. One 'quoted' line per paragraph, each
             ending with a comma. If a line has an apostrophe, use the curly one (’) or put
             the line in "double quotes".
 
@@ -11,12 +12,10 @@
    so phones that already have the game fetch the new version.
    ===================================================================================== */
 window.GIFT = {
-  herName: '',
-  from: '',
+  herName: 'my dear',
+  greeting: 'My dear,',
+  from: 'Your Noah',
   letter: [
-    'You did it! All twenty-four windows are glowing.',
-    'I made this little game for you, one string of lights at a time, hoping it makes you smile.',
-    'Whenever things get tangled, we’ll sort them out the same way: one string at a time.',
-    'Merry Christmas, with all my love.',
+    'Congrats on beating the game dear!!! I noticed you were kinda interested in this game when the ad pops up so I want to personalize it just for you so you can have something to entertain yourself while I’m working, did it work? Anyways I know my baby is so smart she can solve all this by herself, I love you!',
   ],
 };
