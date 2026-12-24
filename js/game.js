@@ -441,6 +441,8 @@
 
   Sound.on = save.sound; sound(); layout(); go('home');
 
+  if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js').catch(() => {}); // offline play
+
   if (TEST) window.TT = {
     get game() { return game; }, get state() { return state; }, view,
     start(i) { if (state === 'letter' || state === 'playing' || state === 'lost') resumable = false; go('intro', i); },

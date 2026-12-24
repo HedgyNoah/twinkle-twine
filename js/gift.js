@@ -7,7 +7,8 @@
             ending with a comma. If a line has an apostrophe, use the curly one (’) or put
             the line in "double quotes".
 
-   Empty names ('') are simply left out.
+   Empty names ('') are simply left out. After saving, run:  node tools/offline-files.js
+   so phones that already have the game fetch the new version.
    ===================================================================================== */
 window.GIFT = {
   herName: '',
