@@ -1,0 +1,14 @@
+{
+  "name": "Twinkle Twine",
+  "short_name": "Twinkle Twine",
+  "description": "A Christmas string puzzle behind the 24 windows of a snowy advent house.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0B252C",
+  "theme_color": "#0B252C",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
